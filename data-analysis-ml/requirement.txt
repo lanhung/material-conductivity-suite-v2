@@ -1,0 +1,17 @@
+pandas
+openpyxl
+pymysql
+numpy
+torch
+xgboost
+transformers
+tqdm
+scikit-learn
+matplotlib
+pydantic
+mysql-connector-python
+SQLAlchemy
+python-dotenv
+jupyter
+jupyterlab
+
